@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\entities\\dtos\\persondtos\\updatepersondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\entities\\dtos\\persondtos\\updatepersondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\entities\\dtos\\persondtos\\createpersondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\entities\\dtos\\persondtos\\createpersondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\backendapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\backendapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\dal\\efcore\\backenddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\dal\\efcore\\backenddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|c:\\users\\aydan\\source\\repos\\backendapi\\backendapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{494E2E43-757D-2D5F-1B51-BF2742664A95}|BackendApi\\BackendApi.csproj|solutionrelative:backendapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdatePersonDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Entities\\DTOs\\PersonDTOs\\UpdatePersonDTO.cs",
+              "RelativeDocumentMoniker": "BackendApi\\Entities\\DTOs\\PersonDTOs\\UpdatePersonDTO.cs",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Entities\\DTOs\\PersonDTOs\\UpdatePersonDTO.cs",
+              "RelativeToolTip": "BackendApi\\Entities\\DTOs\\PersonDTOs\\UpdatePersonDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:27:34.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreatePersonDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Entities\\DTOs\\PersonDTOs\\CreatePersonDTO.cs",
+              "RelativeDocumentMoniker": "BackendApi\\Entities\\DTOs\\PersonDTOs\\CreatePersonDTO.cs",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Entities\\DTOs\\PersonDTOs\\CreatePersonDTO.cs",
+              "RelativeToolTip": "BackendApi\\Entities\\DTOs\\PersonDTOs\\CreatePersonDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:13:36.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PeopleController.cs",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Controllers\\PeopleController.cs",
+              "RelativeDocumentMoniker": "BackendApi\\Controllers\\PeopleController.cs",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Controllers\\PeopleController.cs",
+              "RelativeToolTip": "BackendApi\\Controllers\\PeopleController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwEcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T05:33:13.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BackendApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BackendApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T05:09:03.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Entities\\Person.cs",
+              "RelativeDocumentMoniker": "BackendApi\\Entities\\Person.cs",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Entities\\Person.cs",
+              "RelativeToolTip": "BackendApi\\Entities\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T21:19:52.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BackendApi.csproj",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\BackendApi.csproj",
+              "RelativeDocumentMoniker": "BackendApi\\BackendApi.csproj",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\BackendApi.csproj",
+              "RelativeToolTip": "BackendApi\\BackendApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T05:10:25.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Program.cs",
+              "RelativeDocumentMoniker": "BackendApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\Program.cs",
+              "RelativeToolTip": "BackendApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAgAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:12:38.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BackendDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\DAL\\EFCore\\BackendDbContext.cs",
+              "RelativeDocumentMoniker": "BackendApi\\DAL\\EFCore\\BackendDbContext.cs",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\DAL\\EFCore\\BackendDbContext.cs",
+              "RelativeToolTip": "BackendApi\\DAL\\EFCore\\BackendDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T21:25:21.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\appsettings.json",
+              "RelativeDocumentMoniker": "BackendApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Aydan\\source\\repos\\BackendApi\\BackendApi\\appsettings.json",
+              "RelativeToolTip": "BackendApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-16T21:39:18.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
